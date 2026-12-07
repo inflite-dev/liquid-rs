@@ -1,0 +1,11 @@
+# Ignore all by default
+*
+
+# Allow list
+!src/
+!src/**
+!README.md
+!Cargo.toml
+!Cargo.lock
+!LICENSE
+!.gitignore
